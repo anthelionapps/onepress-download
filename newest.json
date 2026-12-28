@@ -1,6 +1,8 @@
 {
-    "version":  "1.3.0",
-    "note":  "Touchpad, keyboard and PC screen on one page, the PC\u0027s sound on the phone, folders and a Remote page.",
-    "apk":  "Onepress-1.3.0.apk",
-    "apk_sha256":  "0779af0f89f64ef82b53ee581cb5d5ebec0752d5d07edda079705b30b1b627bd"
+    "version":  "1.3.1",
+    "note":  "The phone tells you about new versions, and the PC\u0027s notifications keep coming after a restart of the phone.",
+    "exe":  "Onepress-1.3.1.exe",
+    "exe_sha256":  "100f1307226e3d2e3c52af836946b0d5dfd8ec15f85eb8f9ad877be079aa8a7b",
+    "apk":  "Onepress-1.3.1.apk",
+    "apk_sha256":  "4f32606fe935138dd1a13743f865020aa604752b1e1e16097af4c6d2e4924562"
 }

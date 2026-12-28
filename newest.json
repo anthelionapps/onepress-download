@@ -1,8 +1,8 @@
 {
-    "version":  "1.4.0",
-    "note":  "Disconnect and connect from both sides, favourites on any place, and files to the phone with one key.",
-    "exe":  "Onepress-1.4.0.exe",
-    "exe_sha256":  "2a38645705606e3ef6cd8e17da33e7e37a560d45f405f0ac4787f104c259d05d",
-    "apk":  "Onepress-1.4.0.apk",
-    "apk_sha256":  "3dde7577b9160c0e955977f165a06ffe864ea397d184136549c1fcd63555f266"
+    "version":  "1.5.0",
+    "note":  "Unlock your PC from the phone. Switch it on under Phone connected on the PC.",
+    "exe":  "Onepress-1.5.0.exe",
+    "exe_sha256":  "07ada7fead53093890642228128df8410373ab8b60930461879aa2f6eb82dad2",
+    "apk":  "Onepress-1.5.0.apk",
+    "apk_sha256":  "bbd6ce4234f8a34d4aa6386378b48161703d2dcee77814b73b6cfa9e54b99fa6"
 }

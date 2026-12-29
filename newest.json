@@ -1,8 +1,8 @@
 {
-    "version":  "1.9.0",
-    "note":  "On the PC keys page, slide over the keys to move the mouse.",
-    "exe":  "Onepress-1.9.0.exe",
-    "exe_sha256":  "242bfa5b6ae1c43a85a62460cad113f53d79c992506d9a15840f235c7c5a35c8",
-    "apk":  "Onepress-1.9.0.apk",
-    "apk_sha256":  "86858356a8ead3fcc999417e47c707e950d859bc3080b9c0a2b072f6a18e0ca0"
+    "version":  "1.10.0",
+    "note":  "The open apps are on the touchpad page too, and the phone\u0027s keyboard opens by itself when you click a text box.",
+    "exe":  "Onepress-1.10.0.exe",
+    "exe_sha256":  "5c4383061aa2a777620c5903d21dffcb34ff40183a119905d91aaf0cc2bf71fb",
+    "apk":  "Onepress-1.10.0.apk",
+    "apk_sha256":  "85cfe9ace799b421cb7b6fdf60767217d5f7a94a7e78087cecfc2fbb577559df"
 }

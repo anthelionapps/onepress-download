@@ -1,8 +1,8 @@
 {
-    "version":  "1.5.0",
-    "note":  "Unlock your PC from the phone. Switch it on under Phone connected on the PC.",
-    "exe":  "Onepress-1.5.0.exe",
-    "exe_sha256":  "07ada7fead53093890642228128df8410373ab8b60930461879aa2f6eb82dad2",
-    "apk":  "Onepress-1.5.0.apk",
-    "apk_sha256":  "bbd6ce4234f8a34d4aa6386378b48161703d2dcee77814b73b6cfa9e54b99fa6"
+    "version":  "1.6.0",
+    "note":  "Use the phone away from home, if you switch it on. This first version can still lag and reconnect on mobile data; the next one works on that. Nothing changes in your own Wi-Fi.",
+    "exe":  "Onepress-1.6.0.exe",
+    "exe_sha256":  "ab28e6f81fd70a556cf471553dcf29fe632ce959c62c634848c7836e4c4ce5a7",
+    "apk":  "Onepress-1.6.0.apk",
+    "apk_sha256":  "5ad84ee92209f9312273db3cea71cf2b2f424c9aec8c0cb819a9156319ecfa47"
 }

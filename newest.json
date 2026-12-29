@@ -1,8 +1,8 @@
 {
-    "version":  "1.7.0",
-    "note":  "Away from home it stays connected better and the screen is a real video. New: media buttons for each player, a laptop keyboard on the phone, one key to open and close. Update both the PC and the phone.",
-    "exe":  "Onepress-1.7.0.exe",
-    "exe_sha256":  "99d2d9d3cd309a7cde266ae0ecd3f970a417a2f245fa1d63b447d93c905488be",
-    "apk":  "Onepress-1.7.0.apk",
-    "apk_sha256":  "fe1ec31d8d286ce7542d1744ef7bab4ae982c6dddb5ccc102e0965ddb5a6629f"
+    "version":  "1.8.0",
+    "note":  "The apps that are open on the PC, as small icons below your favourites on the phone. A second tap on the first button goes back to Favourites. Update both the PC and the phone.",
+    "exe":  "Onepress-1.8.0.exe",
+    "exe_sha256":  "093db052ad73e1cf6e2354bcaafc4ae279f98ca78c6d60c2be2815e30333ce26",
+    "apk":  "Onepress-1.8.0.apk",
+    "apk_sha256":  "a8e55c1d57f87bdda61c056eca9d9adb22f88e91c1fcfc4c8a331096823feb52"
 }

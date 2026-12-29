@@ -1,8 +1,8 @@
 {
-    "version":  "1.6.0",
-    "note":  "Use the phone away from home, if you switch it on. This first version can still lag and reconnect on mobile data; the next one works on that. Nothing changes in your own Wi-Fi.",
-    "exe":  "Onepress-1.6.0.exe",
-    "exe_sha256":  "ab28e6f81fd70a556cf471553dcf29fe632ce959c62c634848c7836e4c4ce5a7",
-    "apk":  "Onepress-1.6.0.apk",
-    "apk_sha256":  "5ad84ee92209f9312273db3cea71cf2b2f424c9aec8c0cb819a9156319ecfa47"
+    "version":  "1.7.0",
+    "note":  "Away from home it stays connected better and the screen is a real video. New: media buttons for each player, a laptop keyboard on the phone, one key to open and close. Update both the PC and the phone.",
+    "exe":  "Onepress-1.7.0.exe",
+    "exe_sha256":  "99d2d9d3cd309a7cde266ae0ecd3f970a417a2f245fa1d63b447d93c905488be",
+    "apk":  "Onepress-1.7.0.apk",
+    "apk_sha256":  "fe1ec31d8d286ce7542d1744ef7bab4ae982c6dddb5ccc102e0965ddb5a6629f"
 }

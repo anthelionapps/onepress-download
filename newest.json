@@ -1,8 +1,8 @@
 {
-    "version":  "1.8.0",
-    "note":  "The apps that are open on the PC, as small icons below your favourites on the phone. A second tap on the first button goes back to Favourites. Update both the PC and the phone.",
-    "exe":  "Onepress-1.8.0.exe",
-    "exe_sha256":  "093db052ad73e1cf6e2354bcaafc4ae279f98ca78c6d60c2be2815e30333ce26",
-    "apk":  "Onepress-1.8.0.apk",
-    "apk_sha256":  "a8e55c1d57f87bdda61c056eca9d9adb22f88e91c1fcfc4c8a331096823feb52"
+    "version":  "1.9.0",
+    "note":  "On the PC keys page, slide over the keys to move the mouse.",
+    "exe":  "Onepress-1.9.0.exe",
+    "exe_sha256":  "242bfa5b6ae1c43a85a62460cad113f53d79c992506d9a15840f235c7c5a35c8",
+    "apk":  "Onepress-1.9.0.apk",
+    "apk_sha256":  "86858356a8ead3fcc999417e47c707e950d859bc3080b9c0a2b072f6a18e0ca0"
 }

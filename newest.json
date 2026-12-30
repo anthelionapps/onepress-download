@@ -1,8 +1,8 @@
 {
-    "version":  "1.10.0",
-    "note":  "The open apps are on the touchpad page too, and the phone\u0027s keyboard opens by itself when you click a text box.",
-    "exe":  "Onepress-1.10.0.exe",
-    "exe_sha256":  "5c4383061aa2a777620c5903d21dffcb34ff40183a119905d91aaf0cc2bf71fb",
-    "apk":  "Onepress-1.10.0.apk",
-    "apk_sha256":  "85cfe9ace799b421cb7b6fdf60767217d5f7a94a7e78087cecfc2fbb577559df"
+    "version":  "1.11.0",
+    "note":  "Your phone can be the PC\u0027s microphone: switch it on under Phone connected. It is new, so please try it.",
+    "exe":  "Onepress-1.11.0.exe",
+    "exe_sha256":  "0b777518c367c3cfd3128914849d7b9a58752923ca586e42442e21bd436e92f9",
+    "apk":  "Onepress-1.11.0.apk",
+    "apk_sha256":  "8ced301389e2ae8e1665dc3f3d08db127a1f33f8f49fce12db0d37836e78fcb1"
 }

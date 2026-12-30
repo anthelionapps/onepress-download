@@ -1,8 +1,8 @@
 {
-    "version":  "1.11.0",
-    "note":  "Your phone can be the PC\u0027s microphone: switch it on under Phone connected. It is new, so please try it.",
-    "exe":  "Onepress-1.11.0.exe",
-    "exe_sha256":  "0b777518c367c3cfd3128914849d7b9a58752923ca586e42442e21bd436e92f9",
-    "apk":  "Onepress-1.11.0.apk",
-    "apk_sha256":  "8ced301389e2ae8e1665dc3f3d08db127a1f33f8f49fce12db0d37836e78fcb1"
+    "version":  "1.12.0",
+    "note":  "What plays on the PC is now on the phone too: pause, next, jump and volume from the notifications and the lock screen. Hold an app to close it. New look: True black, behind the gear. The phone as microphone no longer gets lost when you record again right away. Update the phone and the PC.",
+    "exe":  "Onepress-1.12.0.exe",
+    "exe_sha256":  "47918e5e60ee4cc8f0720fccc862860c61c58e8b7f6fc7141ad0678d6e1834ac",
+    "apk":  "Onepress-1.12.0.apk",
+    "apk_sha256":  "89fcfdd365aee0b84a9b9497580b69669d0a4cee2d6eb1e7c752ca0c48a118a1"
 }

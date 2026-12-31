@@ -1,8 +1,8 @@
 {
-    "version":  "1.15.0",
-    "note":  "New versions show themselves at the front, Close only where something is open, and the white arrow is back on phones that recolour apps.",
-    "exe":  "Onepress-1.15.0.exe",
-    "exe_sha256":  "9b61b6479cee001ed1523e2cdd233b75eb17a6dabfd15046fb5164460308607c",
-    "apk":  "Onepress-1.15.0.apk",
-    "apk_sha256":  "929718cbc1df7592d6d444f407f9a48270e43139b30102a08a04d5024f843717"
+    "version":  "1.16.0",
+    "note":  "A new window on the PC: a menu at the side, all your keys in one list, and every setting in one place. Your keys stay.",
+    "exe":  "Onepress-1.16.0.exe",
+    "exe_sha256":  "e8bb4866950218e7743aa76a6d7dca4dd6ef7798e82381356bf57163c811b3e3",
+    "apk":  "Onepress-1.16.0.apk",
+    "apk_sha256":  "9b624274a900009867f31ab5cfb2e3b2d1686e5476ed89a5ca5f344ecf84b646"
 }

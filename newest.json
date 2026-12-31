@@ -1,8 +1,8 @@
 {
-    "version":  "1.14.0",
-    "note":  "A button in the quick panel of the phone opens the mousepad with one tap: gear, then Buttons in the quick panel.",
-    "exe":  "Onepress-1.14.0.exe",
-    "exe_sha256":  "f2a166166bd61a690df2d02bae46dd1657312ce17f88c57597fd7f26d001eda0",
-    "apk":  "Onepress-1.14.0.apk",
-    "apk_sha256":  "a481db8a0ee318f66567ade28db757627b7f800b56832021f0180b11803698c5"
+    "version":  "1.15.0",
+    "note":  "New versions show themselves at the front, Close only where something is open, and the white arrow is back on phones that recolour apps.",
+    "exe":  "Onepress-1.15.0.exe",
+    "exe_sha256":  "9b61b6479cee001ed1523e2cdd233b75eb17a6dabfd15046fb5164460308607c",
+    "apk":  "Onepress-1.15.0.apk",
+    "apk_sha256":  "929718cbc1df7592d6d444f407f9a48270e43139b30102a08a04d5024f843717"
 }

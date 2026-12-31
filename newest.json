@@ -1,8 +1,8 @@
 {
-    "version":  "1.13.0",
-    "note":  "Arrange the open apps on the phone, hold one to close it, drag it up into the favourites. Browser profiles show their picture.",
-    "exe":  "Onepress-1.13.0.exe",
-    "exe_sha256":  "844f1c9aac61eb048e6a864003aca74bfd7afae564289ab84e0f677bd938fb95",
-    "apk":  "Onepress-1.13.0.apk",
-    "apk_sha256":  "81e01a901345381a08af2ef323abef97e5689277648cba2263d768ae3fe09b0d"
+    "version":  "1.14.0",
+    "note":  "A button in the quick panel of the phone opens the mousepad with one tap: gear, then Buttons in the quick panel.",
+    "exe":  "Onepress-1.14.0.exe",
+    "exe_sha256":  "f2a166166bd61a690df2d02bae46dd1657312ce17f88c57597fd7f26d001eda0",
+    "apk":  "Onepress-1.14.0.apk",
+    "apk_sha256":  "a481db8a0ee318f66567ade28db757627b7f800b56832021f0180b11803698c5"
 }

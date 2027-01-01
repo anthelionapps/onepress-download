@@ -1,8 +1,8 @@
 {
-    "version":  "1.16.0",
-    "note":  "A new window on the PC: a menu at the side, all your keys in one list, and every setting in one place. Your keys stay.",
-    "exe":  "Onepress-1.16.0.exe",
-    "exe_sha256":  "e8bb4866950218e7743aa76a6d7dca4dd6ef7798e82381356bf57163c811b3e3",
-    "apk":  "Onepress-1.16.0.apk",
-    "apk_sha256":  "9b624274a900009867f31ab5cfb2e3b2d1686e5476ed89a5ca5f344ecf84b646"
+    "version":  "1.17.0",
+    "note":  "The mousepad: dragging works, apps can be pinned to the row, a back button, and a zoom bar for the PC\u0027s screen.",
+    "exe":  "Onepress-1.17.0.exe",
+    "exe_sha256":  "9f44534d36db26b3dc276f4598aa0a5855033a895c19c7250938215b7ebb892d",
+    "apk":  "Onepress-1.17.0.apk",
+    "apk_sha256":  "d4f9682a7ca7be749846c4fa4bfb96830564d7d4dcfeaf063ec13f3f51611d4d"
 }
